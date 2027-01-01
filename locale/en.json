@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cairn blackboard",
+    "description": "Runs tasks on a shared Cairn Fact–Intent–Hint graph with automatic recording of key tool results and subagent findings. Click the '黑板图' (Blackboard graph) icon in the left main nav or next to the session title to open a native draggable node-link causal graph. You can also type /cairn or open board.html. Disabling stops auto-recording and context injection; local board files remain on disk.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

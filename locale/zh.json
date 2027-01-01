@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cairn 共享黑板",
+    "description": "按 Cairn Fact–Intent–Hint 图推进任务并自动登记工具结果与子代理发现。点击左侧主导航「黑板图」或会话标题旁「黑板图」按钮，即可打开可拖动、带连线的原生因果黑板图；也可输入 /cairn 或用浏览器打开 board.html。停用插件即停止自动登记与上下文注入，本地黑板文件保留。",
+    "detail": "docs/DETAIL.md"
+  }
+}

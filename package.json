@@ -1,0 +1,64 @@
+{
+  "name": "dsh-cairn-blackboard",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "description": "Cairn Fact–Intent–Hint 共享黑板：子代理树协同、工具结果自动登记、去重溯源、原生可拖动因果黑板图与 OODA 收敛",
+  "icon": "./icon.svg",
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src/*.js",
+    "src/graph-core.cjs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "docs",
+    "scripts",
+    "README.md"
+  ],
+  "scripts": {
+    "build:client": "node scripts/build-client.mjs",
+    "test": "npm run build:client && node --test test/*.test.js",
+    "check": "npm run build:client && node --check index.js && node --check client.js && node --check src/graph.js && node --check src/store.js && node --check src/analyzer.js && node --check src/export.js && node --check src/observations.js && node --check src/http-api.js && node --check src/graph-inline.js",
+    "prepack": "npm run build:client",
+    "verify:board": "node scripts/verify-board.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "777441",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/777441/dsh-cairn-blackboard.git"
+  },
+  "homepage": "https://github.com/777441/dsh-cairn-blackboard",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cairn",
+    "blackboard",
+    "fact-intent-hint",
+    "mitnc"
+  ]
+}
