@@ -1,0 +1,11 @@
+- insert:
+    - id: cairn-blackboard
+      name: dsh-cairn-blackboard
+      config:
+        intentTimeoutMs: 180000
+        reasonTimeoutMs: 120000
+        maxIntentsPerReason: 3
+        maxOpenIntents: 24
+        autoToolFacts: true
+        autoLeadIntents: true
+        autoConcludeSubagent: true
